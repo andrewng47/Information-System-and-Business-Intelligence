@@ -1,0 +1,1154 @@
+{
+ "periodo": [
+  "2005-01-01",
+  "2026-10-31"
+ ],
+ "fine_train": "2024-10-01",
+ "visite_analizzate": 47077,
+ "n_min_visite_mese": 30,
+ "mesi_sostituiti": [
+  "2005-08",
+  "2006-08",
+  "2007-08",
+  "2008-08",
+  "2009-08",
+  "2010-08",
+  "2011-08",
+  "2012-08",
+  "2013-08",
+  "2014-08",
+  "2015-08",
+  "2016-08",
+  "2017-08",
+  "2018-08",
+  "2019-08",
+  "2020-04",
+  "2020-05",
+  "2020-08",
+  "2021-08",
+  "2022-08",
+  "2023-08",
+  "2024-08",
+  "2025-08",
+  "2026-08"
+ ],
+ "pazienti": 8976,
+ "inverno_estate": [
+  {
+   "misura": "PAS (mmHg)",
+   "stima": "grezza",
+   "inverno − estate": 5.002,
+   "IC95 inf": 4.467,
+   "IC95 sup": 5.537,
+   "p": 0.0
+  },
+  {
+   "misura": "PAS (mmHg)",
+   "stima": "aggiustata",
+   "inverno − estate": 4.966,
+   "IC95 inf": 4.445,
+   "IC95 sup": 5.488,
+   "p": 0.0
+  },
+  {
+   "misura": "PAS (mmHg)",
+   "stima": "intra-paziente",
+   "inverno − estate": 6.038,
+   "IC95 inf": 5.501,
+   "IC95 sup": 6.576,
+   "p": 0.0
+  },
+  {
+   "misura": "PAD (mmHg)",
+   "stima": "grezza",
+   "inverno − estate": 2.613,
+   "IC95 inf": 2.269,
+   "IC95 sup": 2.958,
+   "p": 0.0
+  },
+  {
+   "misura": "PAD (mmHg)",
+   "stima": "aggiustata",
+   "inverno − estate": 2.708,
+   "IC95 inf": 2.39,
+   "IC95 sup": 3.027,
+   "p": 0.0
+  },
+  {
+   "misura": "PAD (mmHg)",
+   "stima": "intra-paziente",
+   "inverno − estate": 2.783,
+   "IC95 inf": 2.469,
+   "IC95 sup": 3.097,
+   "p": 0.0
+  },
+  {
+   "misura": "Non controllati (punti %)",
+   "stima": "grezza",
+   "inverno − estate": 11.187,
+   "IC95 inf": 9.91,
+   "IC95 sup": 12.465,
+   "p": 0.0
+  },
+  {
+   "misura": "Non controllati (punti %)",
+   "stima": "aggiustata",
+   "inverno − estate": 11.297,
+   "IC95 inf": 10.052,
+   "IC95 sup": 12.542,
+   "p": 0.0
+  },
+  {
+   "misura": "Non controllati (punti %)",
+   "stima": "intra-paziente",
+   "inverno − estate": 13.493,
+   "IC95 inf": 11.967,
+   "IC95 sup": 15.018,
+   "p": 0.0
+  }
+ ],
+ "ampiezza": [
+  {
+   "serie": "pas",
+   "ampiezza STL": 6.72,
+   "ampiezza classica": 6.139,
+   "mese max (STL)": "gen",
+   "mese min (STL)": "giu",
+   "mese max (classica)": "gen",
+   "corr. profili STL-classica": 0.991,
+   "sd residuo": 1.521,
+   "F_S": 0.7,
+   "F_T": 0.717
+  },
+  {
+   "serie": "pad",
+   "ampiezza STL": 4.025,
+   "ampiezza classica": 3.13,
+   "mese max (STL)": "nov",
+   "mese min (STL)": "giu",
+   "mese max (classica)": "dic",
+   "corr. profili STL-classica": 0.985,
+   "sd residuo": 1.141,
+   "F_S": 0.487,
+   "F_T": 0.646
+  },
+  {
+   "serie": "nc",
+   "ampiezza STL": 14.751,
+   "ampiezza classica": 14.117,
+   "mese max (STL)": "nov",
+   "mese min (STL)": "lug",
+   "mese max (classica)": "nov",
+   "corr. profili STL-classica": 0.988,
+   "sd residuo": 4.891,
+   "F_S": 0.547,
+   "F_T": 0.516
+  }
+ ],
+ "permutazione_p": {
+  "pas": 0.0005,
+  "pad": 0.0005,
+  "nc": 0.0005
+ },
+ "interazioni": [
+  {
+   "misura": "pas_mmhg",
+   "interazione": "stagione × C(sesso)",
+   "gradi di libertà": 3,
+   "p": 0.3736,
+   "significativo dopo Bonferroni (p < 0,0125)": false
+  },
+  {
+   "misura": "pas_mmhg",
+   "interazione": "stagione × C(fascia)",
+   "gradi di libertà": 15,
+   "p": 0.0002,
+   "significativo dopo Bonferroni (p < 0,0125)": true
+  },
+  {
+   "misura": "pad_mmhg",
+   "interazione": "stagione × C(sesso)",
+   "gradi di libertà": 3,
+   "p": 0.0219,
+   "significativo dopo Bonferroni (p < 0,0125)": false
+  },
+  {
+   "misura": "pad_mmhg",
+   "interazione": "stagione × C(fascia)",
+   "gradi di libertà": 15,
+   "p": 0.2934,
+   "significativo dopo Bonferroni (p < 0,0125)": false
+  }
+ ],
+ "trend": [
+  {
+   "misura": "PAS (mmHg)",
+   "stima": "grezza",
+   "variazione per 10 anni": 1.847,
+   "IC95 inf": 1.372,
+   "IC95 sup": 2.322,
+   "p": 0.0
+  },
+  {
+   "misura": "PAS (mmHg)",
+   "stima": "aggiustata",
+   "variazione per 10 anni": 1.551,
+   "IC95 inf": 1.048,
+   "IC95 sup": 2.054,
+   "p": 0.0
+  },
+  {
+   "misura": "PAD (mmHg)",
+   "stima": "grezza",
+   "variazione per 10 anni": -0.872,
+   "IC95 inf": -1.21,
+   "IC95 sup": -0.534,
+   "p": 0.0
+  },
+  {
+   "misura": "PAD (mmHg)",
+   "stima": "aggiustata",
+   "variazione per 10 anni": 0.742,
+   "IC95 inf": 0.424,
+   "IC95 sup": 1.06,
+   "p": 0.0
+  },
+  {
+   "misura": "Non controllati (punti %)",
+   "stima": "grezza",
+   "variazione per 10 anni": 0.22,
+   "IC95 inf": -0.431,
+   "IC95 sup": 0.871,
+   "p": 0.507
+  },
+  {
+   "misura": "Non controllati (punti %)",
+   "stima": "aggiustata",
+   "variazione per 10 anni": 2.197,
+   "IC95 inf": 1.47,
+   "IC95 sup": 2.924,
+   "p": 0.0
+  }
+ ],
+ "ordini": {
+  "pas": {
+   "d": 1,
+   "D": 0,
+   "sarima": [
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     0,
+     1,
+     12
+    ],
+    "n"
+   ]
+  },
+  "pad": {
+   "d": 0,
+   "D": 0,
+   "sarima": [
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     12
+    ],
+    "c"
+   ]
+  },
+  "nc": {
+   "d": 0,
+   "D": 0,
+   "sarima": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     12
+    ],
+    "c"
+   ]
+  }
+ },
+ "holdout": [
+  {
+   "serie": "pas",
+   "modello": "Naïve stagionale",
+   "MAE": 2.662,
+   "RMSE": 3.37,
+   "MASE": 1.006,
+   "copertura IC95 %": 100.0,
+   "vs naïve stag. %": 0.0
+  },
+  {
+   "serie": "pas",
+   "modello": "Media 12 mesi",
+   "MAE": 3.498,
+   "RMSE": 4.638,
+   "MASE": 1.323,
+   "copertura IC95 %": 86.364,
+   "vs naïve stag. %": 31.406
+  },
+  {
+   "serie": "pas",
+   "modello": "Holt-Winters",
+   "MAE": 2.436,
+   "RMSE": 3.262,
+   "MASE": 0.921,
+   "copertura IC95 %": 100.0,
+   "vs naïve stag. %": -8.478
+  },
+  {
+   "serie": "pas",
+   "modello": "SARIMA",
+   "MAE": 2.904,
+   "RMSE": 3.845,
+   "MASE": 1.098,
+   "copertura IC95 %": 90.909,
+   "vs naïve stag. %": 9.082
+  },
+  {
+   "serie": "pas",
+   "modello": "Prophet",
+   "MAE": 2.364,
+   "RMSE": 3.228,
+   "MASE": 0.894,
+   "copertura IC95 %": 81.818,
+   "vs naïve stag. %": -11.188
+  },
+  {
+   "serie": "pas",
+   "modello": "Gradient boosting",
+   "MAE": 3.0,
+   "RMSE": 4.041,
+   "MASE": 1.134,
+   "copertura IC95 %": NaN,
+   "vs naïve stag. %": 12.721
+  },
+  {
+   "serie": "pas",
+   "modello": "SARIMAX 2020",
+   "MAE": 3.317,
+   "RMSE": 4.428,
+   "MASE": 1.254,
+   "copertura IC95 %": 81.818,
+   "vs naïve stag. %": 24.622
+  },
+  {
+   "serie": "pad",
+   "modello": "Naïve stagionale",
+   "MAE": 1.043,
+   "RMSE": 1.292,
+   "MASE": 0.545,
+   "copertura IC95 %": 100.0,
+   "vs naïve stag. %": 0.0
+  },
+  {
+   "serie": "pad",
+   "modello": "Media 12 mesi",
+   "MAE": 1.187,
+   "RMSE": 1.661,
+   "MASE": 0.62,
+   "copertura IC95 %": 95.455,
+   "vs naïve stag. %": 13.719
+  },
+  {
+   "serie": "pad",
+   "modello": "Holt-Winters",
+   "MAE": 0.789,
+   "RMSE": 1.02,
+   "MASE": 0.413,
+   "copertura IC95 %": 100.0,
+   "vs naïve stag. %": -24.337
+  },
+  {
+   "serie": "pad",
+   "modello": "SARIMA",
+   "MAE": 1.996,
+   "RMSE": 2.333,
+   "MASE": 1.043,
+   "copertura IC95 %": 95.455,
+   "vs naïve stag. %": 91.285
+  },
+  {
+   "serie": "pad",
+   "modello": "Prophet",
+   "MAE": 0.854,
+   "RMSE": 1.133,
+   "MASE": 0.446,
+   "copertura IC95 %": 100.0,
+   "vs naïve stag. %": -18.2
+  },
+  {
+   "serie": "pad",
+   "modello": "Gradient boosting",
+   "MAE": 1.389,
+   "RMSE": 1.783,
+   "MASE": 0.726,
+   "copertura IC95 %": NaN,
+   "vs naïve stag. %": 33.155
+  },
+  {
+   "serie": "pad",
+   "modello": "SARIMAX 2020",
+   "MAE": 1.968,
+   "RMSE": 2.305,
+   "MASE": 1.029,
+   "copertura IC95 %": 95.455,
+   "vs naïve stag. %": 88.603
+  },
+  {
+   "serie": "nc",
+   "modello": "Naïve stagionale",
+   "MAE": 6.572,
+   "RMSE": 8.478,
+   "MASE": 0.881,
+   "copertura IC95 %": 100.0,
+   "vs naïve stag. %": 0.0
+  },
+  {
+   "serie": "nc",
+   "modello": "Media 12 mesi",
+   "MAE": 8.144,
+   "RMSE": 11.948,
+   "MASE": 1.091,
+   "copertura IC95 %": 90.909,
+   "vs naïve stag. %": 23.927
+  },
+  {
+   "serie": "nc",
+   "modello": "Holt-Winters",
+   "MAE": 6.987,
+   "RMSE": 10.044,
+   "MASE": 0.936,
+   "copertura IC95 %": 100.0,
+   "vs naïve stag. %": 6.317
+  },
+  {
+   "serie": "nc",
+   "modello": "SARIMA",
+   "MAE": 7.124,
+   "RMSE": 10.283,
+   "MASE": 0.955,
+   "copertura IC95 %": 86.364,
+   "vs naïve stag. %": 8.412
+  },
+  {
+   "serie": "nc",
+   "modello": "Prophet",
+   "MAE": 6.961,
+   "RMSE": 10.108,
+   "MASE": 0.933,
+   "copertura IC95 %": 90.909,
+   "vs naïve stag. %": 5.923
+  },
+  {
+   "serie": "nc",
+   "modello": "Gradient boosting",
+   "MAE": 7.502,
+   "RMSE": 10.07,
+   "MASE": 1.005,
+   "copertura IC95 %": NaN,
+   "vs naïve stag. %": 14.153
+  },
+  {
+   "serie": "nc",
+   "modello": "SARIMAX 2020",
+   "MAE": 7.554,
+   "RMSE": 10.684,
+   "MASE": 1.012,
+   "copertura IC95 %": 86.364,
+   "vs naïve stag. %": 14.95
+  }
+ ],
+ "rolling": [
+  {
+   "serie": "pas",
+   "modello": "Naïve stagionale",
+   "MAE": 2.204,
+   "MAE_sd": 0.466,
+   "RMSE": 2.816,
+   "MASE": 0.768,
+   "copertura": 97.825,
+   "origini_in_cui_batte_naive_pct": 0.0,
+   "vs naïve stag. %": 0.0
+  },
+  {
+   "serie": "pas",
+   "modello": "Media 12 mesi",
+   "MAE": 2.538,
+   "MAE_sd": 0.54,
+   "RMSE": 3.132,
+   "MASE": 0.89,
+   "copertura": 94.391,
+   "origini_in_cui_batte_naive_pct": 26.667,
+   "vs naïve stag. %": 15.156
+  },
+  {
+   "serie": "pas",
+   "modello": "Holt-Winters",
+   "MAE": 2.242,
+   "MAE_sd": 0.721,
+   "RMSE": 2.711,
+   "MASE": 0.782,
+   "copertura": 96.678,
+   "origini_in_cui_batte_naive_pct": 55.556,
+   "vs naïve stag. %": 1.69
+  },
+  {
+   "serie": "pas",
+   "modello": "SARIMA",
+   "MAE": 1.999,
+   "MAE_sd": 0.57,
+   "RMSE": 2.515,
+   "MASE": 0.699,
+   "copertura": 96.007,
+   "origini_in_cui_batte_naive_pct": 68.889,
+   "vs naïve stag. %": -9.304
+  },
+  {
+   "serie": "pas",
+   "modello": "Prophet",
+   "MAE": 1.92,
+   "MAE_sd": 0.568,
+   "RMSE": 2.407,
+   "MASE": 0.672,
+   "copertura": 90.128,
+   "origini_in_cui_batte_naive_pct": 77.778,
+   "vs naïve stag. %": -12.906
+  },
+  {
+   "serie": "pas",
+   "modello": "Gradient boosting",
+   "MAE": 2.359,
+   "MAE_sd": 1.181,
+   "RMSE": 2.863,
+   "MASE": 0.821,
+   "copertura": NaN,
+   "origini_in_cui_batte_naive_pct": 55.556,
+   "vs naïve stag. %": 7.013
+  },
+  {
+   "serie": "pad",
+   "modello": "Naïve stagionale",
+   "MAE": 1.382,
+   "MAE_sd": 0.223,
+   "RMSE": 1.655,
+   "MASE": 0.663,
+   "copertura": 100.0,
+   "origini_in_cui_batte_naive_pct": 0.0,
+   "vs naïve stag. %": 0.0
+  },
+  {
+   "serie": "pad",
+   "modello": "Media 12 mesi",
+   "MAE": 1.364,
+   "MAE_sd": 0.281,
+   "RMSE": 1.72,
+   "MASE": 0.653,
+   "copertura": 97.735,
+   "origini_in_cui_batte_naive_pct": 51.111,
+   "vs naïve stag. %": -1.33
+  },
+  {
+   "serie": "pad",
+   "modello": "Holt-Winters",
+   "MAE": 1.247,
+   "MAE_sd": 0.499,
+   "RMSE": 1.456,
+   "MASE": 0.597,
+   "copertura": 98.521,
+   "origini_in_cui_batte_naive_pct": 66.667,
+   "vs naïve stag. %": -9.811
+  },
+  {
+   "serie": "pad",
+   "modello": "SARIMA",
+   "MAE": 1.286,
+   "MAE_sd": 0.392,
+   "RMSE": 1.516,
+   "MASE": 0.626,
+   "copertura": 98.162,
+   "origini_in_cui_batte_naive_pct": 57.778,
+   "vs naïve stag. %": -6.919
+  },
+  {
+   "serie": "pad",
+   "modello": "Prophet",
+   "MAE": 1.155,
+   "MAE_sd": 0.313,
+   "RMSE": 1.353,
+   "MASE": 0.555,
+   "copertura": 98.229,
+   "origini_in_cui_batte_naive_pct": 77.778,
+   "vs naïve stag. %": -16.468
+  },
+  {
+   "serie": "pad",
+   "modello": "Gradient boosting",
+   "MAE": 1.378,
+   "MAE_sd": 0.435,
+   "RMSE": 1.638,
+   "MASE": 0.665,
+   "copertura": NaN,
+   "origini_in_cui_batte_naive_pct": 57.778,
+   "vs naïve stag. %": -0.278
+  },
+  {
+   "serie": "nc",
+   "modello": "Naïve stagionale",
+   "MAE": 5.787,
+   "MAE_sd": 1.291,
+   "RMSE": 7.326,
+   "MASE": 0.715,
+   "copertura": 99.596,
+   "origini_in_cui_batte_naive_pct": 0.0,
+   "vs naïve stag. %": 0.0
+  },
+  {
+   "serie": "nc",
+   "modello": "Media 12 mesi",
+   "MAE": 6.214,
+   "MAE_sd": 1.528,
+   "RMSE": 7.798,
+   "MASE": 0.769,
+   "copertura": 95.939,
+   "origini_in_cui_batte_naive_pct": 40.0,
+   "vs naïve stag. %": 7.381
+  },
+  {
+   "serie": "nc",
+   "modello": "Holt-Winters",
+   "MAE": 5.577,
+   "MAE_sd": 2.104,
+   "RMSE": 6.701,
+   "MASE": 0.683,
+   "copertura": 98.182,
+   "origini_in_cui_batte_naive_pct": 60.0,
+   "vs naïve stag. %": -3.628
+  },
+  {
+   "serie": "nc",
+   "modello": "SARIMA",
+   "MAE": 4.72,
+   "MAE_sd": 1.44,
+   "RMSE": 5.909,
+   "MASE": 0.583,
+   "copertura": 98.182,
+   "origini_in_cui_batte_naive_pct": 80.0,
+   "vs naïve stag. %": -18.427
+  },
+  {
+   "serie": "nc",
+   "modello": "Prophet",
+   "MAE": 4.384,
+   "MAE_sd": 1.529,
+   "RMSE": 5.663,
+   "MASE": 0.543,
+   "copertura": 98.586,
+   "origini_in_cui_batte_naive_pct": 88.889,
+   "vs naïve stag. %": -24.233
+  },
+  {
+   "serie": "nc",
+   "modello": "Gradient boosting",
+   "MAE": 5.298,
+   "MAE_sd": 1.956,
+   "RMSE": 6.712,
+   "MASE": 0.652,
+   "copertura": NaN,
+   "origini_in_cui_batte_naive_pct": 66.667,
+   "vs naïve stag. %": -8.44
+  }
+ ],
+ "diebold_mariano": [
+  {
+   "serie": "pas",
+   "modello": "Media 12 mesi",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": 0.3341,
+   "p (DM, HAC)": 0.015
+  },
+  {
+   "serie": "pas",
+   "modello": "Holt-Winters",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": 0.0373,
+   "p (DM, HAC)": 0.7722
+  },
+  {
+   "serie": "pas",
+   "modello": "Holt-Winters",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -0.2968,
+   "p (DM, HAC)": 0.0083
+  },
+  {
+   "serie": "pas",
+   "modello": "SARIMA",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -0.2051,
+   "p (DM, HAC)": 0.0458
+  },
+  {
+   "serie": "pas",
+   "modello": "SARIMA",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -0.5392,
+   "p (DM, HAC)": 0.0
+  },
+  {
+   "serie": "pas",
+   "modello": "Prophet",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -0.2845,
+   "p (DM, HAC)": 0.0457
+  },
+  {
+   "serie": "pas",
+   "modello": "Prophet",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -0.6186,
+   "p (DM, HAC)": 0.0
+  },
+  {
+   "serie": "pas",
+   "modello": "Gradient boosting",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": 0.1546,
+   "p (DM, HAC)": 0.3485
+  },
+  {
+   "serie": "pas",
+   "modello": "Gradient boosting",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -0.1795,
+   "p (DM, HAC)": 0.3275
+  },
+  {
+   "serie": "pad",
+   "modello": "Media 12 mesi",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -0.0184,
+   "p (DM, HAC)": 0.7769
+  },
+  {
+   "serie": "pad",
+   "modello": "Holt-Winters",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -0.1356,
+   "p (DM, HAC)": 0.042
+  },
+  {
+   "serie": "pad",
+   "modello": "Holt-Winters",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -0.1172,
+   "p (DM, HAC)": 0.0578
+  },
+  {
+   "serie": "pad",
+   "modello": "SARIMA",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -0.0956,
+   "p (DM, HAC)": 0.3665
+  },
+  {
+   "serie": "pad",
+   "modello": "SARIMA",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -0.0772,
+   "p (DM, HAC)": 0.446
+  },
+  {
+   "serie": "pad",
+   "modello": "Prophet",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -0.2276,
+   "p (DM, HAC)": 0.0013
+  },
+  {
+   "serie": "pad",
+   "modello": "Prophet",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -0.2092,
+   "p (DM, HAC)": 0.0001
+  },
+  {
+   "serie": "pad",
+   "modello": "Gradient boosting",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -0.0038,
+   "p (DM, HAC)": 0.966
+  },
+  {
+   "serie": "pad",
+   "modello": "Gradient boosting",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": 0.0145,
+   "p (DM, HAC)": 0.8812
+  },
+  {
+   "serie": "nc",
+   "modello": "Media 12 mesi",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": 0.4271,
+   "p (DM, HAC)": 0.2429
+  },
+  {
+   "serie": "nc",
+   "modello": "Holt-Winters",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -0.2099,
+   "p (DM, HAC)": 0.5791
+  },
+  {
+   "serie": "nc",
+   "modello": "Holt-Winters",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -0.6371,
+   "p (DM, HAC)": 0.0652
+  },
+  {
+   "serie": "nc",
+   "modello": "SARIMA",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -1.0663,
+   "p (DM, HAC)": 0.0
+  },
+  {
+   "serie": "nc",
+   "modello": "SARIMA",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -1.4935,
+   "p (DM, HAC)": 0.0
+  },
+  {
+   "serie": "nc",
+   "modello": "Prophet",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -1.4023,
+   "p (DM, HAC)": 0.0
+  },
+  {
+   "serie": "nc",
+   "modello": "Prophet",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -1.8294,
+   "p (DM, HAC)": 0.0
+  },
+  {
+   "serie": "nc",
+   "modello": "Gradient boosting",
+   "contro": "Naïve stagionale",
+   "differenza MAE media": -0.4884,
+   "p (DM, HAC)": 0.1437
+  },
+  {
+   "serie": "nc",
+   "modello": "Gradient boosting",
+   "contro": "Media 12 mesi",
+   "differenza MAE media": -0.9155,
+   "p (DM, HAC)": 0.02
+  }
+ ],
+ "copertura": [
+  {
+   "serie": "pas",
+   "fattore k": 1.19,
+   "copertura IC95 senza correzione %": 90.91,
+   "copertura IC95 corretto %": 95.45,
+   "errore medio nel test (distorsione)": -1.97
+  },
+  {
+   "serie": "pad",
+   "fattore k": 1.19,
+   "copertura IC95 senza correzione %": 95.45,
+   "copertura IC95 corretto %": 95.45,
+   "errore medio nel test (distorsione)": -2.0
+  },
+  {
+   "serie": "nc",
+   "fattore k": 1.19,
+   "copertura IC95 senza correzione %": 86.36,
+   "copertura IC95 corretto %": 90.91,
+   "errore medio nel test (distorsione)": -5.65
+  }
+ ],
+ "previsione": {
+  "pas": {
+   "mesi": [
+    "2026-11",
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10"
+   ],
+   "previsione": [
+    145.74,
+    145.62,
+    146.68,
+    144.73,
+    145.73,
+    144.77,
+    142.49,
+    139.52,
+    139.43,
+    141.47,
+    143.5,
+    145.38
+   ],
+   "inf 80%": [
+    142.32,
+    141.48,
+    142.11,
+    139.88,
+    140.7,
+    139.62,
+    137.26,
+    134.22,
+    134.1,
+    136.11,
+    138.12,
+    139.99
+   ],
+   "sup 80%": [
+    149.16,
+    149.75,
+    151.25,
+    149.57,
+    150.76,
+    149.92,
+    147.73,
+    144.81,
+    144.77,
+    146.83,
+    148.89,
+    150.78
+   ],
+   "inf 95%": [
+    140.51,
+    139.29,
+    139.7,
+    137.32,
+    138.04,
+    136.89,
+    134.49,
+    131.42,
+    131.27,
+    133.27,
+    135.27,
+    137.13
+   ],
+   "sup 95%": [
+    150.97,
+    151.94,
+    153.66,
+    152.13,
+    153.42,
+    152.65,
+    150.5,
+    147.61,
+    147.59,
+    149.67,
+    151.73,
+    153.64
+   ]
+  },
+  "pad": {
+   "mesi": [
+    "2026-11",
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10"
+   ],
+   "previsione": [
+    84.02,
+    84.03,
+    84.08,
+    84.15,
+    83.89,
+    84.04,
+    83.46,
+    82.64,
+    83.04,
+    83.78,
+    84.5,
+    85.29
+   ],
+   "inf 80%": [
+    81.91,
+    81.52,
+    81.26,
+    81.13,
+    80.74,
+    80.79,
+    80.14,
+    79.27,
+    79.63,
+    80.34,
+    81.05,
+    81.82
+   ],
+   "sup 80%": [
+    86.13,
+    86.55,
+    86.9,
+    87.16,
+    87.05,
+    87.29,
+    86.78,
+    86.01,
+    86.45,
+    87.21,
+    87.96,
+    88.76
+   ],
+   "inf 95%": [
+    80.8,
+    80.18,
+    79.77,
+    79.53,
+    79.07,
+    79.07,
+    78.38,
+    77.48,
+    77.83,
+    78.52,
+    79.22,
+    79.98
+   ],
+   "sup 95%": [
+    87.24,
+    87.88,
+    88.39,
+    88.76,
+    88.72,
+    89.01,
+    88.54,
+    87.8,
+    88.25,
+    89.03,
+    89.79,
+    90.6
+   ]
+  },
+  "nc": {
+   "mesi": [
+    "2026-11",
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10"
+   ],
+   "previsione": [
+    77.49,
+    77.04,
+    76.7,
+    75.2,
+    74.75,
+    73.23,
+    69.83,
+    63.86,
+    63.51,
+    67.64,
+    71.77,
+    76.44
+   ],
+   "inf 80%": [
+    69.05,
+    66.39,
+    64.95,
+    62.84,
+    62.06,
+    60.33,
+    56.82,
+    50.78,
+    50.39,
+    54.5,
+    58.62,
+    63.28
+   ],
+   "sup 80%": [
+    85.94,
+    87.68,
+    88.44,
+    87.55,
+    87.45,
+    86.12,
+    82.84,
+    76.93,
+    76.62,
+    80.78,
+    84.92,
+    89.6
+   ],
+   "inf 95%": [
+    64.57,
+    60.76,
+    58.73,
+    56.3,
+    55.34,
+    53.51,
+    49.94,
+    43.86,
+    43.45,
+    47.55,
+    51.65,
+    56.31
+   ],
+   "sup 95%": [
+    90.41,
+    93.32,
+    94.66,
+    94.09,
+    94.17,
+    92.95,
+    89.73,
+    83.85,
+    83.57,
+    87.74,
+    91.88,
+    96.57
+   ]
+  }
+ }
+}
